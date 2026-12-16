@@ -1,0 +1,98 @@
+Validations:
+recordName: 
+  - required
+  - max length 30 characters
+  - min length 3 characters
+  - only alphabets, numbers, spaces, hyphens (-), and apostrophes (') are allowed (No emojis) , &, * ' are allowed special characters
+  - no consecutive special characters
+  - no special characters at the very start or end
+  - no spaces at the very start or end
+  - no special characters at the very start or end
+  - no special characters at the very start or end
+
+  VaccineType:
+   - Select dropdown, it should have autocomplete with type. User can enter completely new string also. (No emojis)(Use the select component we have in adoption/user)
+   - required if recordType is vaccination
+
+  RecordDate + Time:
+   - required
+   - date picker
+   - must be within 10 years  of the current date
+   - Prefilled with current date and time
+
+   Notes:
+    - optional
+    - max length 164 characters
+
+  attachments:
+   - max 3 allowed
+   - allowed file types: pdf, jpg, jpeg, png, gif, webp
+   - allowed file size: 10MB
+
+  Reminder start date and time:
+    - required if enable reminder is true
+    - date picker
+    - must be in the future /today
+    - must be not more than 1 year from the current date
+    - Prefilled with current date and time
+
+  Repeat End Date and Time:
+    - required if enable reminder is true
+    - date picker
+    - must be in the future /today
+    - must be not more than 1 year from the current date
+    - Prefilled with current date and time
+    - should be after reminder start date and time
+
+    Weight:
+      - required,
+      - must be a positive number
+      - must be less than 1000 kg
+      - must be less than 1000 grams
+      - must be less than 1000 kg
+
+    Medication Start Date and Time:
+    - required if recordType is medication
+    - date picker
+    - must be within 10 years of the current date
+    - Prefilled with current date and time
+    - should be before medication end date and time
+
+
+    Meal Time:
+      - required if recordType is feeding
+      - Radio select like mentioned in desin
+      - single select
+
+    Groomer Name:
+      - required if recordType is grooming
+      - Text input
+      - max length 100 characters
+      - min length 3 characters
+      - only alphabets, numbers, spaces, hyphens (-), and apostrophes (') are allowed (No emojis) , &, * ' are allowed special characters
+      - no consecutive special characters
+      - no special characters at the very start or end
+      - no spaces at the very start or end
+      - no special characters at the very start or end
+      - no special characters at the very start or end
+
+    Vet Name:
+      - required if recordType is vetVisit
+      - Text input
+      - max length 100 characters
+      - min length 3 characters
+      - only alphabets, numbers, spaces, hyphens (-), and apostrophes (') are allowed (No emojis) , &, * ' are allowed special characters
+      - no consecutive special characters
+      - no special characters at the very start or end
+      - no spaces at the very start or end
+      - no special characters at the very start or end
+      - no special characters at the very start or end
+
+    Vet Contact Number:
+      - required if recordType is vetVisit
+      - Text input
+      - max length 10 characters
+      - min length 10 characters
+      - only numbers are allowed
+      - No spaces allowed/No special characters allowed (No emojis)
+ 

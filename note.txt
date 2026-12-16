@@ -1,0 +1,17 @@
+this is used to backend server 
+npx tsx ./src/services/ingestPdf.ts ./pet-img.pdf
+
+'pdf-parse-fork' library can read only text in the pdf it not usefull for multimedia pdf , for multimedia we can use 'Docling' and 'LlamaParse'
+'llama-text-embed-v2' is embedding model only text will convert to vector not usefull for multimedia pdf
+'ColPali' and 'Jina Embeddings v4'is good for multimedia pdf 
+ollama (embedding model runner)- for using multiple embedding model and llm 
+we are using 
+pdfjs-dist for extract text form pdf its depend on graphicsMagick (image processing engine)
+pdf2pc for conver pages to images 
+tesseract.js (ocr -optical character recognition)
+llava 
+minicpm -v4.6 , moondream 
+
+
+
+pdfjs-dist/legacy/build/pdf.mjs: Mozilla's PDF.js library. This parses the PDF binary structure to read individual text items, page sizes, and raw image vector operators.
